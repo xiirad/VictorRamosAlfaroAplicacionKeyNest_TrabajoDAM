@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="900.0" prefWidth="1440.0"
+            stylesheets="@dashboard.css"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.keynest.RegisterController">
+
+    <center>
+        <StackPane>
+            <VBox alignment="CENTER" spacing="18" maxWidth="400" styleClass="login-card">
+                <padding><Insets top="48" bottom="48" left="40" right="40"/></padding>
+
+                <Label text="🔑 KeyNest" styleClass="brand-title" />
+                <Label text="Crea tu cuenta" styleClass="page-subtitle" />
+
+                <TextField fx:id="userField"     promptText="Usuario"            styleClass="search-field" maxWidth="1.7976931348623157E308" />
+                <TextField fx:id="apellidoField" promptText="Apellido"           styleClass="search-field" maxWidth="1.7976931348623157E308" />
+                <PasswordField fx:id="passField"        promptText="Contraseña"         styleClass="search-field" maxWidth="1.7976931348623157E308" />
+                <PasswordField fx:id="passConfirmField" promptText="Confirmar contraseña" styleClass="search-field" maxWidth="1.7976931348623157E308" />
+
+                <Label fx:id="errorLabel"   styleClass="error-label"   text="" wrapText="true" />
+                <Label fx:id="successLabel" styleClass="success-label" text="" wrapText="true" />
+
+                <Button text="Crear cuenta" styleClass="add-button" maxWidth="1.7976931348623157E308"
+                        onAction="#handleRegister" />
+
+                <Hyperlink text="¿Ya tienes cuenta? Inicia sesión" onAction="#goToLogin"
+                           styleClass="link-label" />
+            </VBox>
+        </StackPane>
+    </center>
+
+</BorderPane>
